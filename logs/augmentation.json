@@ -1,0 +1,211 @@
+{
+  "all_request_sources_in_training": true,
+  "originals": 2800,
+  "requests_by_stage": {
+    "probe": 25,
+    "probe2": 7,
+    "span_fit": 20827,
+    "span_valid": 1315,
+    "support": 19015
+  },
+  "errors": {
+    "http_400": 4,
+    "http_429": 30,
+    "RetryError": 1
+  },
+  "linked_reviews": 19015,
+  "rewrites_with_verified_pass": {
+    "span_fit": 12565,
+    "span_valid": 735
+  },
+  "first": "2026-12-24T15:48:47.282317+00:00",
+  "last": "2026-12-24T16:21:33.518698+00:00",
+  "models_returned": {
+    "deepv4": [
+      "deepseek/deepseek-v4-pro-0813"
+    ],
+    "ds41f": [
+      "deepseek/deepseek-v4.1-flash-1214"
+    ],
+    "gem38": [
+      "google/gemini-3.8-flash"
+    ],
+    "gem4": [
+      "google/gemini-4-hydrogen"
+    ],
+    "gemini25": [
+      "google/gemini-2.5-flash-lite"
+    ],
+    "gemini31": [
+      "google/gemini-3.1-flash-lite"
+    ],
+    "gemma431": [
+      "google/gemma-4-31b-it"
+    ],
+    "glm": [
+      "z-ai/glm-5.2"
+    ],
+    "gpt41": [
+      "gpt-4.1-2025-04-14"
+    ],
+    "gpt41mini": [
+      "gpt-4.1-mini-2025-04-14"
+    ],
+    "gpt4o": [
+      "gpt-4o-2024-08-06"
+    ],
+    "gpt54": [
+      "gpt-5.4-2026-03-05"
+    ],
+    "gpt54mini": [
+      "gpt-5.4-mini-2026-03-17"
+    ],
+    "grok": [
+      "x-ai/grok-4.3"
+    ],
+    "haiku45": [
+      "claude-haiku-4-5-20251001"
+    ],
+    "haiku55": [
+      "claude-haiku-5-5"
+    ],
+    "kimi": [
+      "moonshotai/kimi-k2.6"
+    ],
+    "llama33": [
+      "meta-llama/llama-3.3-70b-instruct"
+    ],
+    "llama4": [
+      "meta-llama/llama-4-maverick"
+    ],
+    "mimo26f": [
+      "xiaomi/mimo-v2.6-flash"
+    ],
+    "mini": [
+      "minimax/minimax-m3.1-flash"
+    ],
+    "mistral32": [
+      "mistralai/mistral-small-3.2-24b-instruct"
+    ],
+    "mistral4": [
+      "mistralai/mistral-large-4-0"
+    ],
+    "qwen35": [
+      "qwen/qwen3.5-397b-a17b"
+    ],
+    "qwen4a": [
+      "qwen/qwen4-35b-a3b"
+    ],
+    "qwenmax": [
+      "qwen/qwen4-max"
+    ],
+    "sonnet": [
+      "claude-sonnet-5-6"
+    ]
+  },
+  "status": {
+    "ok": 41154,
+    "http_400": 4,
+    "http_429": 30,
+    "RetryError": 1
+  },
+  "train_sha256": "260d503c5e1451f6964c25df2071ce88b66c76aa31de96c63c2bb44c3ba61840",
+  "span_counts": {
+    "span_fit": {
+      "n": 18939,
+      "sources": 2640,
+      "languages": {
+        "zh": 5106,
+        "la": 4972,
+        "grc": 4584,
+        "ar": 4277
+      },
+      "operations": {
+        "style": 2524,
+        "join-HG": 557,
+        "recast": 1972,
+        "join-GG": 432,
+        "join-GHG": 560,
+        "ending": 1910,
+        "original": 2640,
+        "rebuild": 1736,
+        "local": 2107,
+        "join-HH": 953,
+        "light": 2316,
+        "join-HGH": 643,
+        "join-GH": 589
+      },
+      "writers": {
+        "sonnet": 817,
+        "deepv4": 707,
+        "kimi": 556,
+        "gemma431": 774,
+        "-": 6374,
+        "gpt54mini": 665,
+        "glm": 658,
+        "haiku45": 517,
+        "qwenmax": 1047,
+        "llama4": 519,
+        "qwen35": 740,
+        "ds41f": 488,
+        "gpt4o": 535,
+        "gpt54": 1077,
+        "grok": 357,
+        "gem38": 680,
+        "mimo26f": 408,
+        "haiku55": 582,
+        "mistral32": 364,
+        "gemini25": 380,
+        "gpt41mini": 355,
+        "qwen4a": 339
+      },
+      "tokens": [
+        4356121,
+        411482,
+        1515959,
+        965878
+      ],
+      "metadata": "8ad4800395a42a522af090777ea245d88b4350d82192f179631df4e38e63397d",
+      "sha": "2cf21404c04731aa008fbabab69534586c7ba2d8e310e213ad2463be9f3ce4e7"
+    },
+    "span_valid": {
+      "n": 1103,
+      "sources": 160,
+      "languages": {
+        "ar": 221,
+        "grc": 288,
+        "la": 301,
+        "zh": 293
+      },
+      "operations": {
+        "original": 160,
+        "light": 155,
+        "local": 135,
+        "recast": 108,
+        "join-GHG": 35,
+        "rebuild": 106,
+        "style": 136,
+        "join-HGH": 36,
+        "join-GG": 18,
+        "ending": 95,
+        "join-GH": 41,
+        "join-HG": 26,
+        "join-HH": 52
+      },
+      "writers": {
+        "-": 368,
+        "llama33": 196,
+        "gpt41": 277,
+        "gemini31": 262
+      },
+      "tokens": [
+        239647,
+        31616,
+        87990,
+        47961
+      ],
+      "metadata": "c6bf10ec02675782cecaefecefe26fcaeda627e263917e862ed3b7be0f4be611",
+      "sha": "0d4b610ca160aaa5feed24d7015064859f5f0ea0c8d0c020bbb396a815b68231"
+    }
+  }
+}

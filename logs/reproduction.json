@@ -1,0 +1,18 @@
+{
+  "original_cpu_run": {
+    "source_records": 7031,
+    "individual_decisions_matched": 7031,
+    "zip_bytes_verified": true
+  },
+  "release_replay": {
+    "source": "2_test.json",
+    "sample": 512,
+    "matches": 512,
+    "device": "CPU",
+    "cpu": "Intel Xeon Platinum 8481C",
+    "threads_per_prediction": 6,
+    "worker_groups": 2,
+    "workers_per_group": 8,
+    "selection": "Sort zero-based indices i by SHA-256 of the UTF-8 string release-replay/{i} with i in decimal. Take the first 512 indices and alternate them between two worker groups. No labels are used for selection."
+  }
+}

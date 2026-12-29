@@ -1,0 +1,10 @@
+{
+  "time": "2026-12-24T23:22:46.397595+00:00",
+  "primary": "Q",
+  "view": "canonical",
+  "threshold": 0.0,
+  "epoch": 5,
+  "single": true,
+  "document_receipt_sha256": "2da40555e6f358a64c8c835aa73826acb8095526f28388cde9b6ab961674c2ad",
+  "original_selection_file_sha256": "352887cac72626b1b37d8c54279f4a22caf2ea48cb701d680cae229925e657eb"
+}

@@ -1,0 +1,11 @@
+{
+  "epochs": {
+    "1": "d98ab0ba9203e706f2ac87f557bc71e18feb48dcf2a955cc998364c53289d1dc",
+    "2": "18b5d0bb4d10427186b1d196feda0822eada9ce8be1bcf341918ea123bca0799",
+    "3": "1688e3b16ae93a259c76d43e6babd5191296c9f9a6da1847f44a5b9dde986920",
+    "4": "ae10d86a8c0d054a10da5540aaca02f565e03fbff19e2fe7a19bdb4738580e52",
+    "5": "e5a5528d7146ada3ac51bbe8fc3bb53b008569b2262ad1002e15da28c9fc2b00"
+  },
+  "steps": 875,
+  "config": "97b692da5bf7bfeded9dedefdfa68bea2d8bfa30840075ea999195a155c05bdb"
+}

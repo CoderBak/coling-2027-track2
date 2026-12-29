@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "64b3d981b0b5dfe30fddf796d91f5eba4a32d1cd046de6e76829805d74ec48a9",
+  "payload_sha256": "f66c4f0f00ddbe792854f1c02a25dbd7ccd62ec4ac70cc8a12e06711fcce5e31",
+  "input_sha256": "45d9d3d405680b63881de039e69f568f1f0035aa04a0d2f85699f5fecb4c6d4e",
+  "model": "Q",
+  "threshold": 0,
+  "view": "canonical",
+  "records": 7031,
+  "device": "cpu",
+  "threads_per_prediction": 6,
+  "source": "https://nlp2ct.github.io/COLING-2027-Workshop-AIGCTrustDetect/shared-tasks/2_test.json"
+}

@@ -1,0 +1,14 @@
+.venv/
+*.pyc
+__pycache__/
+.ruff_cache/
+base/
+weights/
+run/
+2_test.json
+2_train.json
+*.safetensors
+*.gpg
+*.passphrase
+private/
+training-api.zip

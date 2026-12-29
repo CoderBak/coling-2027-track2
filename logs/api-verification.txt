@@ -1,0 +1,4 @@
+Verified 2,800 originals and 14,000 matching generations against the official training set.
+Verified all request templates and responses recorded for successful calls.
+Linked 19,015 review inputs to writer outputs and 13,300 retained transformations to passing reviews.
+Verified 41189 call records across 2800 training sources. {'ok': 41154, 'http_400': 4, 'http_429': 30, 'RetryError': 1}

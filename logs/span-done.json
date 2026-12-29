@@ -1,0 +1,71 @@
+{
+  "assets": "4c1e8fba3d7e7a4630780386a66cb87f314500798dea17eeaf3164d110bd02b7",
+  "config": "8252bc14bbd6e2cbb6a08456760a6dd0c8420e6d269fa326028f52391c8f487f",
+  "winners": [
+    {
+      "stage": "segment",
+      "epoch": 1,
+      "loss": 1.6798862766575169,
+      "updates": 592,
+      "visits": 18939,
+      "seconds": 364.69890951085836
+    },
+    {
+      "stage": "repeat2",
+      "epoch": 3,
+      "loss": 1.5456749168602195,
+      "updates": 592,
+      "visits": 18939,
+      "selection_token_macro_f1": 0.5716069752819305,
+      "confusion": [
+        [
+          212147,
+          724,
+          26776
+        ],
+        [
+          8213,
+          2279,
+          21124
+        ],
+        [
+          14959,
+          932,
+          72099
+        ]
+      ],
+      "seconds": 491.26618697028607
+    },
+    {
+      "stage": "crops",
+      "epoch": 1,
+      "loss": 1.8996947004988387,
+      "updates": 592,
+      "visits": 18939,
+      "selection_token_macro_f1": 0.5786590715118791,
+      "confusion": [
+        [
+          212293,
+          562,
+          26792
+        ],
+        [
+          8339,
+          2565,
+          20712
+        ],
+        [
+          14451,
+          932,
+          72607
+        ]
+      ],
+      "seconds": 421.5019459556788
+    }
+  ],
+  "weights": {
+    "segment": "1d19c0130477630e644df866931baa7b41ba664dda5165332a8688faefff7fbb",
+    "repeat2": "e9ab2739b5e4425c760041e97a61a86d2fe0a46e55526d0718c92b7c6b4f9e75",
+    "crops": "bcfaa0fa92cffabcdfb570d9739c697df3c1e5be82a8289c10c5a6e99d5dd6d3"
+  }
+}

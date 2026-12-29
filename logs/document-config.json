@@ -1,0 +1,18 @@
+{
+  "parent": "span-main",
+  "arm": "robust",
+  "base": "Qwen3.5-35B-A3B-Base",
+  "revision": "0f0813072d2358973511097385626f21fcb6d422",
+  "assets": "4c1e8fba3d7e7a4630780386a66cb87f314500798dea17eeaf3164d110bd02b7",
+  "world": 6,
+  "seed": 20261224,
+  "indices": "7c803436bf0942e7def0bf97c05ddc2b5aed301260acbd3e3369c75b97ebe12b",
+  "batch": 16,
+  "train": "b1ff15d23d197a5385ae4552a4a798b229c5cfe519bdafff0db23ea93bef3f35",
+  "code": "1ef94569ce349adefc93affbaf13431e7dea3fc51536aae887d6c918a79379d4",
+  "parent_sha": "a7d1be8f5ecff85eb5d889aabd942610d0e158a46bf1dfd8b716e9aec4926281",
+  "more": {
+    "file": "53daf548cf379dd9b22cde24ea2ca182baef557e6fc4acac023997d73a1cbc5c",
+    "plain": true
+  }
+}
